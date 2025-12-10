@@ -1,0 +1,369 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+nav{
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 8vh;
+    display: flex;
+     justify-content: space-evenly;
+     align-items: center;
+     background-color: #F5F7FA;
+}
+.image{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    /* border: 1px solid rebeccapurple; */
+
+}
+.title{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    /* border: 1px solid black; */
+
+}
+h3{
+    display: inline;
+    width: 150px;
+    text-align:center;
+}
+.button{
+    /* border: 1px solid purple; */
+    display: flex;
+    justify-content: end;
+    
+    width: 30%;
+}
+
+#nav_button{
+    margin-right: 18px;
+    border-radius: 5px;
+    border: none;
+    width:100px;
+    height: 3vh;
+    /* border: 1px solid blue; */
+}
+.bcolor{
+    background-color: green;
+    color: white;
+}
+.section_1{
+    background-color: #F5F7FA ;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 15px;
+    /* border: 2px solid red; */
+
+}
+.for_description{
+    /* border: 1px solid red; */
+    margin: auto;
+
+}
+.heading{
+    font-size: 64px;
+}
+span{
+    display: block;
+    color: green;
+}
+.para1{
+    margin-top: 5px;
+}
+.register{
+    background-color: green;
+    color: white;
+    margin-top: 55px;
+    width: 120px;
+    height: 35px;
+}
+.for_image{
+    /* border: 1px solid blue; */
+
+    padding-left: 300px;
+}
+.for_cricle{
+    width: 100%;
+    display:flex;
+    justify-content: end;
+    gap: 10px;
+    /* border: 1px solid blue; */
+}
+.cricle{
+    border: 1px solid;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgb(5, 80, 5);
+}
+#c2{
+    background-color: rgb(115, 230, 115);
+}
+#c3{
+    background-color: rgb(115, 230, 115);
+}
+.section_2{
+    margin-top: 30px;
+    height: 190px;
+    /* border: 2px solid blue; */
+}
+.head-para{
+    /* border: 1px solid red; */
+    text-align: center;
+}
+.head{
+    font-size: 36px;
+}
+.icons{
+    height:5vh;
+    margin-top: 45px;
+    display: flex;
+    justify-content: space-evenly;
+    /* border: 1px solid red; */
+}
+#iii{
+    width: 55px;
+    height: 30px;
+}
+.section_3{
+    /* border: 2px solid red; */
+    margin-top: 35px;
+    height: 416px;
+}
+.center{
+    text-align: center;
+    color: black;
+}
+.grid{
+    display: flex;
+    justify-content: space-evenly;
+}
+.for_cards{
+    /* border: 1px solid blue; */
+    width: 300px;
+    height: 260px;
+    /* margin-left: 35px; */
+}
+.forcardimg{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center; 
+    margin-top: 45px; 
+}
+.cardcenter{
+    text-align: center;
+}
+.cardpara{
+    text-align:center;
+}
+.ccc{
+    color: black;
+}
+.section_4{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row-reverse;
+    height: 433px;
+    /* border: 1px solid blue; */
+}
+.headandparaa{
+    /* border: 1px solid black; */
+    width: 100%;
+    margin: auto;
+}
+.onlypara{
+    margin-top: 25px;
+}
+.learn{
+    width: 151px;
+    height: 52px;
+    background-color: #4CAF4F;
+    color: white;
+    margin-top: 25px;
+    border: none;
+    border-radius: 2px;
+}
+.frame{
+    width: 100%;
+    display: flex;
+}
+.ggg{
+    margin: auto;
+}
+.color{
+    color: black;
+}
+.section_5{
+    /* border: 1px solid red; */
+    margin-top: 25px;
+    background-color: #F5F7FA;
+    height: 288px;
+    /* display: flex; */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.leftside{
+    /* border: 1px solid red; */
+    margin: auto;
+    margin-right: 90px;
+}
+#size{
+    font-size: 36px;
+}
+.mmm{
+    margin-top: 10px;
+}
+.rightside{
+    /* border: 1px solid red; */
+    margin: auto;
+    margin-left: 50px;
+    
+}
+#section_6{
+    /* border: 1px solid red; */
+    margin-top: 30px;
+}
+.section_7{
+    background-color: #F5F7FA;
+    display: flex;
+    gap: 20px;
+    /* border: 1px solid red; */
+    margin-top: 45px;
+}
+.imggg{
+    margin-left: 80px;
+    display: flex;
+    justify-content: end;
+    /* border: 1px solid blue; */
+    width: 25%;
+}
+.padding{
+    /* padding-left: 25px; */
+    text-align: justify;  
+    margin-top: 45px;
+}
+.zero{
+    color: #4CAF4F;
+    margin-top: 15px;
+}
+.hero{
+    margin-top: 15px;
+}
+.desss{
+    width: 40%;
+    text-align: justify;
+    margin-left: 55px;
+    /* border: 2px solid black; */
+}
+.inline_icons{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 47px;
+}
+.big{
+    font-size: 20px;
+    color:#4CAF4F;
+}
+.section_8{
+    height: 506px;
+    /* border: 2px solid red; */
+    margin-top: 40px;
+}
+.h1p1{
+    /* border: 1px solid red; */
+    width: 30%;
+    margin: auto;
+}
+.caring{
+    text-align: center;
+    font-size: 36px;
+}
+.the{
+    text-align: center;
+}
+.position{
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.section_9{
+    /* border: 1px solid red; */
+    margin-top: 35px;
+    height: 300px ;
+}
+.www{
+    width: 887px;
+    height: 152px;
+    font-size: 64px;
+    text-align: center;
+    /* border: 1px solid red; */
+    margin: auto;
+}
+.lastb{
+    border: none;
+    width: 178px;
+    height: 52px;
+    background-color: #4CAF4F;
+    color: white;
+}
+.bbb{
+    /* border: 1px solid red; */
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;    
+}
+.footer{
+    /* border: 1px solid red; */
+    margin-top: 35px;
+    height:328px;
+    display: flex;
+    background-color: black;
+}
+.colum{
+    /* border: 2px solid black; */
+    width: 350px;
+    height: 190px;
+    margin-top: 55px;
+    margin-left: 55px;
+    color: white;
+}
+#end{
+    color: white;
+    margin-left: 5px;
+    margin-top: 25px;
+}
+.aaa{
+    color: white;
+    margin-top: 25px;
+}
+.lasttt{
+    color: white;
+    margin-left: 25px;
+    width: 635px;
+    /* height: 200px; */
+    /* border: 1px solid green; */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 15px;
+    
+}
+
+.input{
+    color: white;
+    /* border: 1px solid blue; */
+    padding-top: 65px;
+    margin-left: 125px;
+    width: 20%;
+}
+.xxx{
+    color: white;
+    width: 255px;
+    height: 45px;
+}
